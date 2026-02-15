@@ -1,0 +1,137 @@
+{
+    "instances": [
+        {
+            "type": "DetectAgent",
+            "extra": {
+                "TLE_0": "DETECT_A",
+                "TLE_1": "1 00000U 23666A   25050.38416887  .00000000  00000-0 00000000 0 00002",
+                "TLE_2": "2 00000  53.0000 000.0000 0000011   0.0000   0.0000 15.50000000000000",
+                "Area": "10.1.0.0",
+                "OrbitIndex": "0",
+                "SatelliteIndex": "0",
+                "AgentRole": "detector"
+            },
+            "device_info": {}
+        },
+        {
+            "type": "LightAgent",
+            "extra": {
+                "TLE_0": "LIGHT_A1",
+                "TLE_1": "1 00001U 23666A   25050.38416887  .00000000  00000-0 00000000 0 00002",
+                "TLE_2": "2 00001  53.0000 000.0000 0000011   0.0000  90.0000 15.50000000000000",
+                "Area": "10.1.1.0",
+                "OrbitIndex": "0",
+                "SatelliteIndex": "1",
+                "AgentRole": "light",
+                "DetectAgent": "DETECT_A"
+            },
+            "device_info": {}
+        },
+        {
+            "type": "LightAgent",
+            "extra": {
+                "TLE_0": "LIGHT_A2",
+                "TLE_1": "1 00002U 23666A   25050.38416887  .00000000  00000-0 00000000 0 00002",
+                "TLE_2": "2 00002  53.0000 000.0000 0000011   0.0000 180.0000 15.50000000000000",
+                "Area": "10.1.2.0",
+                "OrbitIndex": "0",
+                "SatelliteIndex": "2",
+                "AgentRole": "light",
+                "DetectAgent": "DETECT_A"
+            },
+            "device_info": {}
+        },
+        {
+            "type": "LightAgent",
+            "extra": {
+                "TLE_0": "LIGHT_A3",
+                "TLE_1": "1 00003U 23666A   25050.38416887  .00000000  00000-0 00000000 0 00002",
+                "TLE_2": "2 00003  53.0000 000.0000 0000011   0.0000 270.0000 15.50000000000000",
+                "Area": "10.1.3.0",
+                "OrbitIndex": "0",
+                "SatelliteIndex": "3",
+                "AgentRole": "light",
+                "DetectAgent": "DETECT_A"
+            },
+            "device_info": {}
+        },
+        {
+            "type": "DetectAgent",
+            "extra": {
+                "TLE_0": "DETECT_B",
+                "TLE_1": "1 00004U 23666A   25050.38416887  .00000000  00000-0 00000000 0 00002",
+                "TLE_2": "2 00004  53.0000 060.0000 0000011   0.0000  45.0000 15.50000000000000",
+                "Area": "10.2.0.0",
+                "OrbitIndex": "1",
+                "SatelliteIndex": "0",
+                "AgentRole": "detector"
+            },
+            "device_info": {}
+        },
+        {
+            "type": "LightAgent",
+            "extra": {
+                "TLE_0": "LIGHT_B1",
+                "TLE_1": "1 00005U 23666A   25050.38416887  .00000000  00000-0 00000000 0 00002",
+                "TLE_2": "2 00005  53.0000 060.0000 0000011   0.0000 135.0000 15.50000000000000",
+                "Area": "10.2.1.0",
+                "OrbitIndex": "1",
+                "SatelliteIndex": "1",
+                "AgentRole": "light",
+                "DetectAgent": "DETECT_B"
+            },
+            "device_info": {}
+        },
+        {
+            "type": "LightAgent",
+            "extra": {
+                "TLE_0": "LIGHT_B2",
+                "TLE_1": "1 00006U 23666A   25050.38416887  .00000000  00000-0 00000000 0 00002",
+                "TLE_2": "2 00006  53.0000 060.0000 0000011   0.0000 225.0000 15.50000000000000",
+                "Area": "10.2.2.0",
+                "OrbitIndex": "1",
+                "SatelliteIndex": "2",
+                "AgentRole": "light",
+                "DetectAgent": "DETECT_B"
+            },
+            "device_info": {}
+        },
+        {
+            "type": "LightAgent",
+            "extra": {
+                "TLE_0": "LIGHT_B3",
+                "TLE_1": "1 00007U 23666A   25050.38416887  .00000000  00000-0 00000000 0 00002",
+                "TLE_2": "2 00007  53.0000 060.0000 0000011   0.0000 315.0000 15.50000000000000",
+                "Area": "10.2.3.0",
+                "OrbitIndex": "1",
+                "SatelliteIndex": "3",
+                "AgentRole": "light",
+                "DetectAgent": "DETECT_B"
+            },
+            "device_info": {}
+        },
+        {
+            "type": "GroundAgent",
+            "extra": {
+                "Name": "北京地面站",
+                "Latitude": "39.9",
+                "Longitude": "116.4",
+                "Altitude": "50"
+            },
+            "device_info": {}
+        }
+    ],
+    "links": [
+        {"end1": "DETECT_A", "end2": "LIGHT_A1", "type": "intra-orbit"},
+        {"end1": "LIGHT_A1", "end2": "LIGHT_A2", "type": "intra-orbit"},
+        {"end1": "LIGHT_A2", "end2": "LIGHT_A3", "type": "intra-orbit"},
+        {"end1": "LIGHT_A3", "end2": "DETECT_A", "type": "intra-orbit"},
+        
+        {"end1": "DETECT_B", "end2": "LIGHT_B1", "type": "intra-orbit"},
+        {"end1": "LIGHT_B1", "end2": "LIGHT_B2", "type": "intra-orbit"},
+        {"end1": "LIGHT_B2", "end2": "LIGHT_B3", "type": "intra-orbit"},
+        {"end1": "LIGHT_B3", "end2": "DETECT_B", "type": "intra-orbit"},
+        
+        {"end1": "DETECT_A", "end2": "DETECT_B", "type": "inter-orbit"}
+    ]
+}

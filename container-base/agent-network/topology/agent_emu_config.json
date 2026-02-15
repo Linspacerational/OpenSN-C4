@@ -1,0 +1,35 @@
+{
+    "DetectAgent": {
+        "image": "detect-agent",
+        "container_envs": {
+            "USE_LLM": "false",
+            "DETECTION_INTERVAL": "15",
+            "STATUS_TIMEOUT": "60"
+        },
+        "resource_limit": {
+            "nano_cpu": "500M",
+            "memory_byte": "512M"
+        }
+    },
+    "LightAgent": {
+        "image": "light-agent",
+        "container_envs": {
+            "REPORT_INTERVAL": "10",
+            "COLLECT_INTERVAL": "5"
+        },
+        "resource_limit": {
+            "nano_cpu": "100M",
+            "memory_byte": "128M"
+        }
+    },
+    "GroundAgent": {
+        "image": "ground-agent",
+        "container_envs": {
+            "USE_LLM": "false"
+        },
+        "resource_limit": {
+            "nano_cpu": "500M",
+            "memory_byte": "512M"
+        }
+    }
+}

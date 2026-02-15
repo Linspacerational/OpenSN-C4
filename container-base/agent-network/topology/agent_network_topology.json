@@ -1,0 +1,122 @@
+{
+  "name": "satellite-agent-network",
+  "description": "卫星Agent网络拓扑 - 2轨道面x4卫星 + 1地面站",
+  "version": "1.0",
+  "created": "2026-02-16",
+  "orbits": [
+    {
+      "orbit_index": 0,
+      "name": "轨道面A",
+      "altitude": 550,
+      "inclination": 53.0,
+      "satellites": [
+        {
+          "instance_id": "detect-a",
+          "type": "detect-agent",
+          "is_detector": true,
+          "orbit_position": 0
+        },
+        {
+          "instance_id": "light-a1",
+          "type": "light-agent",
+          "is_detector": false,
+          "orbit_position": 90
+        },
+        {
+          "instance_id": "light-a2",
+          "type": "light-agent",
+          "is_detector": false,
+          "orbit_position": 180
+        },
+        {
+          "instance_id": "light-a3",
+          "type": "light-agent",
+          "is_detector": false,
+          "orbit_position": 270
+        }
+      ]
+    },
+    {
+      "orbit_index": 1,
+      "name": "轨道面B",
+      "altitude": 550,
+      "inclination": 53.0,
+      "satellites": [
+        {
+          "instance_id": "detect-b",
+          "type": "detect-agent",
+          "is_detector": true,
+          "orbit_position": 45
+        },
+        {
+          "instance_id": "light-b1",
+          "type": "light-agent",
+          "is_detector": false,
+          "orbit_position": 135
+        },
+        {
+          "instance_id": "light-b2",
+          "type": "light-agent",
+          "is_detector": false,
+          "orbit_position": 225
+        },
+        {
+          "instance_id": "light-b3",
+          "type": "light-agent",
+          "is_detector": false,
+          "orbit_position": 315
+        }
+      ]
+    }
+  ],
+  "ground_stations": [
+    {
+      "instance_id": "ground-1",
+      "type": "ground-agent",
+      "name": "北京地面站",
+      "latitude": 39.9,
+      "longitude": 116.4,
+      "altitude": 50
+    }
+  ],
+  "links": {
+    "intra_orbit": {
+      "description": "同轨道相邻卫星链路",
+      "bandwidth_kbps": 1000000,
+      "enabled": true
+    },
+    "inter_orbit": {
+      "description": "跨轨道Detect-Detect链路",
+      "bandwidth_kbps": 1000000,
+      "enabled": true,
+      "polar_disconnect": true
+    },
+    "ground_link": {
+      "description": "星地链路",
+      "bandwidth_kbps": 100000,
+      "enabled": true
+    }
+  },
+  "node_images": {
+    "detect-agent": {
+      "image": "detect-agent",
+      "env": {
+        "USE_LLM": "false",
+        "DETECTION_INTERVAL": "15"
+      }
+    },
+    "light-agent": {
+      "image": "light-agent",
+      "env": {
+        "REPORT_INTERVAL": "10",
+        "COLLECT_INTERVAL": "5"
+      }
+    },
+    "ground-agent": {
+      "image": "ground-agent",
+      "env": {
+        "USE_LLM": "false"
+      }
+    }
+  }
+}

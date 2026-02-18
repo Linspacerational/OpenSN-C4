@@ -537,3 +537,864 @@
 2026-02-19 01:59:33.882 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
 2026-02-19 01:59:33.884 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
 2026-02-19 01:59:33.884 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 01:59:42.260 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 01:59:42.332 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 01:59:42.336 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=44.40°, lon=97.10°, alt=550km
+2026-02-19 01:59:42.338 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-42.56°, lon=143.38°, alt=800km
+2026-02-19 01:59:42.340 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-42.56°, lon=-36.62°, alt=800km
+2026-02-19 01:59:42.342 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-0.94°, lon=9.79°, alt=550km
+2026-02-19 01:59:42.344 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=43.10°, lon=43.89°, alt=550km
+2026-02-19 01:59:42.348 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-44.40°, lon=173.97°, alt=550km
+2026-02-19 01:59:42.359 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=0.94°, lon=-170.21°, alt=550km
+2026-02-19 01:59:42.364 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 01:59:42.366 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=43.10°, lon=-47.79°, alt=550km
+2026-02-19 01:59:42.369 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 01:59:42.375 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 01:59:42.377 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 01:59:42.380 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 01:59:42.383 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 01:59:42.385 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 01:59:42.388 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 01:59:42.391 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 01:59:42.393 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 01:59:42.393 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 01:59:43.902 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 01:59:43.987 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 01:59:43.991 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=44.34°, lon=85.77°, alt=550km
+2026-02-19 01:59:43.993 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-42.54°, lon=143.50°, alt=800km
+2026-02-19 01:59:43.995 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-42.54°, lon=-36.50°, alt=800km
+2026-02-19 01:59:43.997 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-44.34°, lon=-140.07°, alt=550km
+2026-02-19 01:59:44.002 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=0.85°, lon=75.26°, alt=550km
+2026-02-19 01:59:44.004 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-0.85°, lon=-58.90°, alt=550km
+2026-02-19 01:59:44.006 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-0.85°, lon=-93.28°, alt=550km
+2026-02-19 01:59:44.009 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 01:59:44.011 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-43.16°, lon=-158.91°, alt=550km
+2026-02-19 01:59:44.013 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 01:59:44.016 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 01:59:44.018 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 01:59:44.021 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 01:59:44.023 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 01:59:44.025 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 01:59:44.028 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 01:59:44.031 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 01:59:44.033 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 01:59:44.034 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 01:59:52.409 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 01:59:52.494 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 01:59:52.498 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=44.04°, lon=97.85°, alt=550km
+2026-02-19 01:59:52.500 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-42.39°, lon=144.13°, alt=800km
+2026-02-19 01:59:52.502 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-42.39°, lon=-35.87°, alt=800km
+2026-02-19 01:59:52.504 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-0.40°, lon=10.16°, alt=550km
+2026-02-19 01:59:52.506 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=43.48°, lon=44.61°, alt=550km
+2026-02-19 01:59:52.509 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-44.04°, lon=174.72°, alt=550km
+2026-02-19 01:59:52.511 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=0.40°, lon=-169.84°, alt=550km
+2026-02-19 01:59:52.513 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 01:59:52.516 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=43.48°, lon=-47.06°, alt=550km
+2026-02-19 01:59:52.518 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 01:59:52.520 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 01:59:52.523 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 01:59:52.525 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 01:59:52.536 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 01:59:52.537 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 01:59:52.540 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 01:59:52.548 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 01:59:52.552 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 01:59:52.552 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 01:59:54.055 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 01:59:54.125 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 01:59:54.133 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=43.98°, lon=86.52°, alt=550km
+2026-02-19 01:59:54.135 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-42.36°, lon=144.25°, alt=800km
+2026-02-19 01:59:54.138 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-42.36°, lon=-35.75°, alt=800km
+2026-02-19 01:59:54.140 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-43.98°, lon=-139.32°, alt=550km
+2026-02-19 01:59:54.143 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=0.31°, lon=75.63°, alt=550km
+2026-02-19 01:59:54.145 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-0.31°, lon=-58.54°, alt=550km
+2026-02-19 01:59:54.147 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-0.31°, lon=-92.92°, alt=550km
+2026-02-19 01:59:54.150 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 01:59:54.152 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-43.54°, lon=-158.19°, alt=550km
+2026-02-19 01:59:54.163 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 01:59:54.164 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 01:59:54.167 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 01:59:54.175 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 01:59:54.178 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 01:59:54.181 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 01:59:54.184 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 01:59:54.188 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 01:59:54.190 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 01:59:54.191 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:02.578 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:02.668 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:02.673 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=43.66°, lon=98.60°, alt=550km
+2026-02-19 02:00:02.675 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-42.21°, lon=144.87°, alt=800km
+2026-02-19 02:00:02.677 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-42.21°, lon=-35.13°, alt=800km
+2026-02-19 02:00:02.679 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=0.14°, lon=10.52°, alt=550km
+2026-02-19 02:00:02.681 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=43.86°, lon=45.35°, alt=550km
+2026-02-19 02:00:02.683 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-43.66°, lon=175.46°, alt=550km
+2026-02-19 02:00:02.685 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-0.14°, lon=-169.48°, alt=550km
+2026-02-19 02:00:02.688 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:02.693 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=43.86°, lon=-46.32°, alt=550km
+2026-02-19 02:00:02.695 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:02.697 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:02.699 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:02.702 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:02.704 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:02.707 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:02.709 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:02.711 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:02.714 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:02.714 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:04.210 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:04.315 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:04.321 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=43.60°, lon=87.26°, alt=550km
+2026-02-19 02:00:04.324 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-42.18°, lon=145.00°, alt=800km
+2026-02-19 02:00:04.329 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-42.18°, lon=-35.00°, alt=800km
+2026-02-19 02:00:04.331 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-43.60°, lon=-138.58°, alt=550km
+2026-02-19 02:00:04.334 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-0.23°, lon=75.99°, alt=550km
+2026-02-19 02:00:04.336 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=0.23°, lon=-58.17°, alt=550km
+2026-02-19 02:00:04.338 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=0.23°, lon=-92.55°, alt=550km
+2026-02-19 02:00:04.341 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:04.343 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-43.92°, lon=-157.45°, alt=550km
+2026-02-19 02:00:04.346 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:04.348 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:04.351 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:04.353 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:04.356 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:04.358 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:04.361 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:04.363 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:04.365 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:04.365 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:12.743 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:12.826 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:12.832 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=43.28°, lon=99.33°, alt=550km
+2026-02-19 02:00:12.835 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-42.03°, lon=145.62°, alt=800km
+2026-02-19 02:00:12.839 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-42.03°, lon=-34.38°, alt=800km
+2026-02-19 02:00:12.855 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=0.68°, lon=10.89°, alt=550km
+2026-02-19 02:00:12.856 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=44.23°, lon=46.10°, alt=550km
+2026-02-19 02:00:12.858 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-43.28°, lon=176.20°, alt=550km
+2026-02-19 02:00:12.860 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-0.68°, lon=-169.11°, alt=550km
+2026-02-19 02:00:12.862 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:12.866 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=44.23°, lon=-45.57°, alt=550km
+2026-02-19 02:00:12.870 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:12.872 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:12.875 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:12.877 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:12.879 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:12.881 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:12.886 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:12.888 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:12.891 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:12.891 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:14.382 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:14.460 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:14.465 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=43.22°, lon=87.99°, alt=550km
+2026-02-19 02:00:14.467 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-42.00°, lon=145.73°, alt=800km
+2026-02-19 02:00:14.470 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-42.00°, lon=-34.27°, alt=800km
+2026-02-19 02:00:14.480 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-43.22°, lon=-137.85°, alt=550km
+2026-02-19 02:00:14.481 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-0.77°, lon=76.36°, alt=550km
+2026-02-19 02:00:14.483 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=0.77°, lon=-57.81°, alt=550km
+2026-02-19 02:00:14.485 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=0.77°, lon=-92.18°, alt=550km
+2026-02-19 02:00:14.488 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:14.490 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-44.29°, lon=-156.70°, alt=550km
+2026-02-19 02:00:14.492 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:14.495 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:14.500 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:14.502 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:14.505 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:14.507 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:14.509 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:14.511 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:14.513 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:14.514 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:22.908 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:22.982 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:22.989 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=42.90°, lon=100.05°, alt=550km
+2026-02-19 02:00:22.991 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.84°, lon=146.35°, alt=800km
+2026-02-19 02:00:22.993 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.84°, lon=-33.65°, alt=800km
+2026-02-19 02:00:22.996 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=1.22°, lon=11.25°, alt=550km
+2026-02-19 02:00:22.998 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=44.59°, lon=46.86°, alt=550km
+2026-02-19 02:00:23.000 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-42.90°, lon=176.92°, alt=550km
+2026-02-19 02:00:23.004 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-1.22°, lon=-168.75°, alt=550km
+2026-02-19 02:00:23.006 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:23.008 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=44.59°, lon=-44.82°, alt=550km
+2026-02-19 02:00:23.011 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:23.013 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:23.015 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:23.018 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:23.020 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:23.022 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:23.024 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:23.026 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:23.030 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:23.030 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:24.537 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:24.623 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:24.631 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=42.84°, lon=88.71°, alt=550km
+2026-02-19 02:00:24.633 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.81°, lon=146.47°, alt=800km
+2026-02-19 02:00:24.635 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.81°, lon=-33.53°, alt=800km
+2026-02-19 02:00:24.638 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-42.84°, lon=-137.13°, alt=550km
+2026-02-19 02:00:24.640 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-1.31°, lon=76.72°, alt=550km
+2026-02-19 02:00:24.643 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=1.31°, lon=-57.44°, alt=550km
+2026-02-19 02:00:24.645 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=1.31°, lon=-91.82°, alt=550km
+2026-02-19 02:00:24.648 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:24.650 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-44.65°, lon=-155.94°, alt=550km
+2026-02-19 02:00:24.653 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:24.655 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:24.658 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:24.660 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:24.663 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:24.665 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:24.668 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:24.671 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:24.676 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:24.676 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:33.054 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:33.127 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:33.133 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=42.51°, lon=100.76°, alt=550km
+2026-02-19 02:00:33.135 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.65°, lon=147.08°, alt=800km
+2026-02-19 02:00:33.137 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.65°, lon=-32.92°, alt=800km
+2026-02-19 02:00:33.139 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=1.76°, lon=11.62°, alt=550km
+2026-02-19 02:00:33.141 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=44.95°, lon=47.62°, alt=550km
+2026-02-19 02:00:33.152 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-42.51°, lon=177.63°, alt=550km
+2026-02-19 02:00:33.152 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-1.76°, lon=-168.38°, alt=550km
+2026-02-19 02:00:33.155 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:33.157 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=44.95°, lon=-44.05°, alt=550km
+2026-02-19 02:00:33.159 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:33.162 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:33.164 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:33.166 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:33.171 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:33.174 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:33.176 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:33.179 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:33.181 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:33.181 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:34.692 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:34.764 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:34.776 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=42.45°, lon=89.42°, alt=550km
+2026-02-19 02:00:34.778 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.61°, lon=147.20°, alt=800km
+2026-02-19 02:00:34.780 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.61°, lon=-32.80°, alt=800km
+2026-02-19 02:00:34.782 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-42.45°, lon=-136.42°, alt=550km
+2026-02-19 02:00:34.784 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-1.85°, lon=77.09°, alt=550km
+2026-02-19 02:00:34.787 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=1.85°, lon=-57.08°, alt=550km
+2026-02-19 02:00:34.789 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=1.85°, lon=-91.45°, alt=550km
+2026-02-19 02:00:34.791 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:34.793 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-45.01°, lon=-155.17°, alt=550km
+2026-02-19 02:00:34.795 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:34.799 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:34.801 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:34.804 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:34.806 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:34.808 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:34.810 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:34.812 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:34.814 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:34.814 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:43.197 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:43.289 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:43.293 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=42.12°, lon=101.47°, alt=550km
+2026-02-19 02:00:43.295 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.45°, lon=147.81°, alt=800km
+2026-02-19 02:00:43.297 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.45°, lon=-32.19°, alt=800km
+2026-02-19 02:00:43.299 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=2.30°, lon=11.99°, alt=550km
+2026-02-19 02:00:43.303 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=45.31°, lon=48.40°, alt=550km
+2026-02-19 02:00:43.305 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-42.12°, lon=178.33°, alt=550km
+2026-02-19 02:00:43.307 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-2.30°, lon=-168.01°, alt=550km
+2026-02-19 02:00:43.310 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:43.312 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=45.31°, lon=-43.28°, alt=550km
+2026-02-19 02:00:43.314 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:43.316 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:43.318 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:43.320 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:43.322 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:43.325 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:43.327 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:43.329 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:43.331 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:43.331 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:44.828 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:44.912 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:44.918 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=42.05°, lon=90.12°, alt=550km
+2026-02-19 02:00:44.921 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.41°, lon=147.93°, alt=800km
+2026-02-19 02:00:44.923 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.41°, lon=-32.07°, alt=800km
+2026-02-19 02:00:44.925 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-42.05°, lon=-135.72°, alt=550km
+2026-02-19 02:00:44.927 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-2.39°, lon=77.45°, alt=550km
+2026-02-19 02:00:44.930 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=2.39°, lon=-56.71°, alt=550km
+2026-02-19 02:00:44.932 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=2.39°, lon=-91.09°, alt=550km
+2026-02-19 02:00:44.934 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:44.936 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-45.36°, lon=-154.40°, alt=550km
+2026-02-19 02:00:44.938 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:44.941 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:44.943 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:44.946 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:44.948 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:44.951 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:44.953 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:44.959 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:44.962 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:44.962 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:53.354 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:53.421 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:53.425 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=41.72°, lon=102.16°, alt=550km
+2026-02-19 02:00:53.427 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.24°, lon=148.53°, alt=800km
+2026-02-19 02:00:53.430 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.24°, lon=-31.47°, alt=800km
+2026-02-19 02:00:53.432 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=2.84°, lon=12.35°, alt=550km
+2026-02-19 02:00:53.435 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=45.65°, lon=49.18°, alt=550km
+2026-02-19 02:00:53.438 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-41.72°, lon=179.02°, alt=550km
+2026-02-19 02:00:53.440 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-2.84°, lon=-167.65°, alt=550km
+2026-02-19 02:00:53.442 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:53.444 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=45.65°, lon=-42.49°, alt=550km
+2026-02-19 02:00:53.456 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:53.458 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:53.461 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:53.468 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:53.471 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:53.474 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:53.476 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:53.480 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:53.482 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:53.482 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:00:54.984 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:00:55.062 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:00:55.067 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=41.66°, lon=90.81°, alt=550km
+2026-02-19 02:00:55.069 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.21°, lon=148.65°, alt=800km
+2026-02-19 02:00:55.071 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.21°, lon=-31.35°, alt=800km
+2026-02-19 02:00:55.082 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-41.66°, lon=-135.03°, alt=550km
+2026-02-19 02:00:55.083 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-2.93°, lon=77.82°, alt=550km
+2026-02-19 02:00:55.086 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=2.93°, lon=-56.34°, alt=550km
+2026-02-19 02:00:55.088 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=2.93°, lon=-90.72°, alt=550km
+2026-02-19 02:00:55.094 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:00:55.096 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-45.71°, lon=-153.61°, alt=550km
+2026-02-19 02:00:55.099 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:00:55.101 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:00:55.103 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:00:55.106 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:00:55.108 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:00:55.111 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:00:55.113 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:00:55.116 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:00:55.118 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:00:55.118 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:03.507 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:03.600 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:03.606 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=41.32°, lon=102.84°, alt=550km
+2026-02-19 02:01:03.608 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.03°, lon=149.25°, alt=800km
+2026-02-19 02:01:03.613 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.03°, lon=-30.75°, alt=800km
+2026-02-19 02:01:03.616 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=3.39°, lon=12.72°, alt=550km
+2026-02-19 02:01:03.618 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=45.99°, lon=49.98°, alt=550km
+2026-02-19 02:01:03.621 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-41.32°, lon=179.71°, alt=550km
+2026-02-19 02:01:03.623 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-3.39°, lon=-167.28°, alt=550km
+2026-02-19 02:01:03.626 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:03.628 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=45.99°, lon=-41.69°, alt=550km
+2026-02-19 02:01:03.631 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:03.633 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:03.636 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:03.638 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:03.641 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:03.643 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:03.646 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:03.648 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:03.651 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:03.651 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:05.145 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:05.246 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:05.252 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=41.25°, lon=91.49°, alt=550km
+2026-02-19 02:01:05.254 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-41.00°, lon=149.37°, alt=800km
+2026-02-19 02:01:05.256 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-41.00°, lon=-30.63°, alt=800km
+2026-02-19 02:01:05.259 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-41.25°, lon=-134.34°, alt=550km
+2026-02-19 02:01:05.261 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-3.47°, lon=78.19°, alt=550km
+2026-02-19 02:01:05.263 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=3.47°, lon=-55.98°, alt=550km
+2026-02-19 02:01:05.266 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=3.47°, lon=-90.35°, alt=550km
+2026-02-19 02:01:05.268 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:05.270 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-46.05°, lon=-152.81°, alt=550km
+2026-02-19 02:01:05.273 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:05.275 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:05.278 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:05.280 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:05.283 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:05.285 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:05.301 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:05.302 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:05.304 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:05.304 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:13.668 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:13.743 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:13.747 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=40.91°, lon=103.52°, alt=550km
+2026-02-19 02:01:13.750 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-40.82°, lon=149.96°, alt=800km
+2026-02-19 02:01:13.752 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-40.82°, lon=-30.04°, alt=800km
+2026-02-19 02:01:13.754 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=3.92°, lon=13.08°, alt=550km
+2026-02-19 02:01:13.757 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=46.33°, lon=50.79°, alt=550km
+2026-02-19 02:01:13.759 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-40.91°, lon=-179.61°, alt=550km
+2026-02-19 02:01:13.761 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-3.92°, lon=-166.92°, alt=550km
+2026-02-19 02:01:13.764 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:13.766 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=46.33°, lon=-40.89°, alt=550km
+2026-02-19 02:01:13.768 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:13.777 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:13.780 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:13.782 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:13.785 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:13.788 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:13.791 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:13.793 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:13.796 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:13.796 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:15.330 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:15.418 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:15.424 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=40.84°, lon=92.17°, alt=550km
+2026-02-19 02:01:15.426 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-40.78°, lon=150.08°, alt=800km
+2026-02-19 02:01:15.428 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-40.78°, lon=-29.92°, alt=800km
+2026-02-19 02:01:15.430 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-40.84°, lon=-133.67°, alt=550km
+2026-02-19 02:01:15.432 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-4.01°, lon=78.55°, alt=550km
+2026-02-19 02:01:15.438 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=4.01°, lon=-55.61°, alt=550km
+2026-02-19 02:01:15.441 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=4.01°, lon=-89.99°, alt=550km
+2026-02-19 02:01:15.443 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:15.445 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-46.38°, lon=-152.00°, alt=550km
+2026-02-19 02:01:15.448 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:15.450 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:15.453 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:15.455 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:15.457 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:15.460 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:15.462 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:15.465 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:15.467 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:15.467 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:23.821 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:23.898 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:23.902 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=40.50°, lon=104.18°, alt=550km
+2026-02-19 02:01:23.904 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-40.60°, lon=150.67°, alt=800km
+2026-02-19 02:01:23.906 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-40.60°, lon=-29.33°, alt=800km
+2026-02-19 02:01:23.908 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=4.46°, lon=13.45°, alt=550km
+2026-02-19 02:01:23.910 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=46.66°, lon=51.60°, alt=550km
+2026-02-19 02:01:23.912 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-40.50°, lon=-178.95°, alt=550km
+2026-02-19 02:01:23.914 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-4.46°, lon=-166.55°, alt=550km
+2026-02-19 02:01:23.916 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:23.919 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=46.66°, lon=-40.07°, alt=550km
+2026-02-19 02:01:23.921 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:23.923 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:23.926 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:23.929 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:23.931 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:23.933 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:23.936 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:23.938 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:23.944 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:23.944 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:25.487 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:25.560 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:25.567 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=40.43°, lon=92.83°, alt=550km
+2026-02-19 02:01:25.569 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-40.56°, lon=150.78°, alt=800km
+2026-02-19 02:01:25.571 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-40.56°, lon=-29.22°, alt=800km
+2026-02-19 02:01:25.573 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-40.43°, lon=-133.00°, alt=550km
+2026-02-19 02:01:25.576 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-4.55°, lon=78.92°, alt=550km
+2026-02-19 02:01:25.578 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=4.55°, lon=-55.24°, alt=550km
+2026-02-19 02:01:25.580 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=4.55°, lon=-89.62°, alt=550km
+2026-02-19 02:01:25.582 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:25.585 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-46.71°, lon=-151.18°, alt=550km
+2026-02-19 02:01:25.587 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:25.589 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:25.592 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:25.595 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:25.600 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:25.603 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:25.605 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:25.608 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:25.618 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:25.618 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:33.958 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:34.035 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:34.039 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=40.08°, lon=104.84°, alt=550km
+2026-02-19 02:01:34.041 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-40.37°, lon=151.37°, alt=800km
+2026-02-19 02:01:34.043 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-40.37°, lon=-28.63°, alt=800km
+2026-02-19 02:01:34.045 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=5.00°, lon=13.82°, alt=550km
+2026-02-19 02:01:34.047 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=46.98°, lon=52.43°, alt=550km
+2026-02-19 02:01:34.049 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-40.08°, lon=-178.29°, alt=550km
+2026-02-19 02:01:34.051 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-5.00°, lon=-166.18°, alt=550km
+2026-02-19 02:01:34.053 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:34.055 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=46.98°, lon=-39.24°, alt=550km
+2026-02-19 02:01:34.060 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:34.062 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:34.064 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:34.066 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:34.068 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:34.070 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:34.072 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:34.075 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:34.077 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:34.077 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:35.636 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:35.705 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:35.717 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=40.01°, lon=93.49°, alt=550km
+2026-02-19 02:01:35.719 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-40.34°, lon=151.49°, alt=800km
+2026-02-19 02:01:35.721 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-40.34°, lon=-28.51°, alt=800km
+2026-02-19 02:01:35.725 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-40.01°, lon=-132.35°, alt=550km
+2026-02-19 02:01:35.727 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-5.09°, lon=79.29°, alt=550km
+2026-02-19 02:01:35.729 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=5.09°, lon=-54.88°, alt=550km
+2026-02-19 02:01:35.731 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=5.09°, lon=-89.25°, alt=550km
+2026-02-19 02:01:35.733 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:35.735 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-47.03°, lon=-150.35°, alt=550km
+2026-02-19 02:01:35.737 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:35.740 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:35.742 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:35.744 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:35.747 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:35.749 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:35.751 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:35.753 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:35.756 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:35.756 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:44.100 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:44.202 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:44.208 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=39.66°, lon=105.49°, alt=550km
+2026-02-19 02:01:44.210 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-40.14°, lon=152.07°, alt=800km
+2026-02-19 02:01:44.213 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-40.14°, lon=-27.93°, alt=800km
+2026-02-19 02:01:44.215 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=5.54°, lon=14.19°, alt=550km
+2026-02-19 02:01:44.217 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=47.30°, lon=53.27°, alt=550km
+2026-02-19 02:01:44.219 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-39.66°, lon=-177.64°, alt=550km
+2026-02-19 02:01:44.222 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-5.54°, lon=-165.81°, alt=550km
+2026-02-19 02:01:44.224 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:44.226 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=47.30°, lon=-38.40°, alt=550km
+2026-02-19 02:01:44.229 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:44.231 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:44.234 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:44.237 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:44.239 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:44.241 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:44.243 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:44.248 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:44.250 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:44.250 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:45.783 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:45.861 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:45.867 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=39.59°, lon=94.14°, alt=550km
+2026-02-19 02:01:45.869 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-40.11°, lon=152.18°, alt=800km
+2026-02-19 02:01:45.871 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-40.11°, lon=-27.82°, alt=800km
+2026-02-19 02:01:45.874 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-39.59°, lon=-131.70°, alt=550km
+2026-02-19 02:01:45.876 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-5.63°, lon=79.66°, alt=550km
+2026-02-19 02:01:45.878 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=5.63°, lon=-54.51°, alt=550km
+2026-02-19 02:01:45.881 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=5.63°, lon=-88.88°, alt=550km
+2026-02-19 02:01:45.883 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:45.886 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-47.35°, lon=-149.51°, alt=550km
+2026-02-19 02:01:45.888 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:45.891 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:45.893 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:45.899 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:45.902 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:45.904 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:45.906 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:45.909 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:45.912 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:45.912 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:54.267 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:54.344 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:54.348 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=39.24°, lon=106.13°, alt=550km
+2026-02-19 02:01:54.350 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-39.91°, lon=152.76°, alt=800km
+2026-02-19 02:01:54.352 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-39.91°, lon=-27.24°, alt=800km
+2026-02-19 02:01:54.355 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=6.08°, lon=14.56°, alt=550km
+2026-02-19 02:01:54.357 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=47.60°, lon=54.12°, alt=550km
+2026-02-19 02:01:54.359 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-39.24°, lon=-177.00°, alt=550km
+2026-02-19 02:01:54.361 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-6.08°, lon=-165.44°, alt=550km
+2026-02-19 02:01:54.368 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:54.370 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=47.60°, lon=-37.56°, alt=550km
+2026-02-19 02:01:54.373 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:54.375 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:54.378 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:54.380 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:54.382 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:54.384 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:54.387 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:54.389 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:54.391 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:54.391 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:01:55.923 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:01:55.985 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:01:55.989 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=39.17°, lon=94.78°, alt=550km
+2026-02-19 02:01:55.994 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-39.87°, lon=152.87°, alt=800km
+2026-02-19 02:01:55.996 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-39.87°, lon=-27.13°, alt=800km
+2026-02-19 02:01:55.998 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-39.17°, lon=-131.06°, alt=550km
+2026-02-19 02:01:56.000 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-6.17°, lon=80.03°, alt=550km
+2026-02-19 02:01:56.003 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=6.17°, lon=-54.14°, alt=550km
+2026-02-19 02:01:56.005 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=6.17°, lon=-88.52°, alt=550km
+2026-02-19 02:01:56.007 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:01:56.009 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-47.65°, lon=-148.66°, alt=550km
+2026-02-19 02:01:56.011 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:01:56.021 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:01:56.022 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:01:56.024 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:01:56.026 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:01:56.028 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:01:56.031 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:01:56.033 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:01:56.035 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:01:56.035 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:04.408 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:04.500 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:04.506 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=38.81°, lon=106.76°, alt=550km
+2026-02-19 02:02:04.508 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-39.67°, lon=153.45°, alt=800km
+2026-02-19 02:02:04.510 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-39.67°, lon=-26.55°, alt=800km
+2026-02-19 02:02:04.512 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=6.62°, lon=14.93°, alt=550km
+2026-02-19 02:02:04.514 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=47.91°, lon=54.98°, alt=550km
+2026-02-19 02:02:04.517 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-38.81°, lon=-176.37°, alt=550km
+2026-02-19 02:02:04.519 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-6.62°, lon=-165.07°, alt=550km
+2026-02-19 02:02:04.522 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:04.524 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=47.91°, lon=-36.70°, alt=550km
+2026-02-19 02:02:04.526 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:04.529 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:04.532 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:04.534 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:04.536 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:04.539 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:04.545 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:04.548 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:04.550 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:04.550 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:06.060 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:06.144 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:06.149 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=38.74°, lon=95.41°, alt=550km
+2026-02-19 02:02:06.151 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-39.63°, lon=153.56°, alt=800km
+2026-02-19 02:02:06.154 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-39.63°, lon=-26.44°, alt=800km
+2026-02-19 02:02:06.156 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-38.74°, lon=-130.43°, alt=550km
+2026-02-19 02:02:06.158 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-6.71°, lon=80.40°, alt=550km
+2026-02-19 02:02:06.162 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=6.71°, lon=-53.77°, alt=550km
+2026-02-19 02:02:06.164 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=6.71°, lon=-88.15°, alt=550km
+2026-02-19 02:02:06.167 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:06.169 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-47.95°, lon=-147.80°, alt=550km
+2026-02-19 02:02:06.172 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:06.175 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:06.180 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:06.183 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:06.186 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:06.188 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:06.191 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:06.193 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:06.195 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:06.195 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:14.571 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:14.663 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:14.667 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=38.38°, lon=107.39°, alt=550km
+2026-02-19 02:02:14.669 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-39.43°, lon=154.13°, alt=800km
+2026-02-19 02:02:14.672 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-39.43°, lon=-25.87°, alt=800km
+2026-02-19 02:02:14.674 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=7.16°, lon=15.30°, alt=550km
+2026-02-19 02:02:14.676 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=48.20°, lon=55.85°, alt=550km
+2026-02-19 02:02:14.680 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-38.38°, lon=-175.74°, alt=550km
+2026-02-19 02:02:14.682 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-7.16°, lon=-164.70°, alt=550km
+2026-02-19 02:02:14.684 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:14.686 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=48.20°, lon=-35.83°, alt=550km
+2026-02-19 02:02:14.688 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:14.690 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:14.693 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:14.694 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:14.696 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:14.698 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:14.701 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:14.703 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:14.705 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:14.705 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:16.209 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:16.292 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:16.297 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=38.31°, lon=96.03°, alt=550km
+2026-02-19 02:02:16.299 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-39.39°, lon=154.24°, alt=800km
+2026-02-19 02:02:16.301 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-39.39°, lon=-25.76°, alt=800km
+2026-02-19 02:02:16.303 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-38.31°, lon=-129.81°, alt=550km
+2026-02-19 02:02:16.306 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-7.25°, lon=80.77°, alt=550km
+2026-02-19 02:02:16.308 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=7.25°, lon=-53.40°, alt=550km
+2026-02-19 02:02:16.310 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=7.25°, lon=-87.77°, alt=550km
+2026-02-19 02:02:16.312 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:16.314 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-48.25°, lon=-146.93°, alt=550km
+2026-02-19 02:02:16.316 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:16.319 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:16.321 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:16.324 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:16.326 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:16.328 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:16.330 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:16.333 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:16.338 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:16.338 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:24.727 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:24.827 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:24.832 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=37.94°, lon=108.01°, alt=550km
+2026-02-19 02:02:24.834 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-39.18°, lon=154.81°, alt=800km
+2026-02-19 02:02:24.836 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-39.18°, lon=-25.19°, alt=800km
+2026-02-19 02:02:24.838 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=7.70°, lon=15.67°, alt=550km
+2026-02-19 02:02:24.840 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=48.49°, lon=56.73°, alt=550km
+2026-02-19 02:02:24.843 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-37.94°, lon=-175.13°, alt=550km
+2026-02-19 02:02:24.845 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-7.70°, lon=-164.33°, alt=550km
+2026-02-19 02:02:24.847 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:24.850 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=48.49°, lon=-34.95°, alt=550km
+2026-02-19 02:02:24.852 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:24.854 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:24.857 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:24.859 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:24.865 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:24.867 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:24.870 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:24.872 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:24.875 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:24.875 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:26.360 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:26.430 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:26.446 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=37.87°, lon=96.64°, alt=550km
+2026-02-19 02:02:26.447 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-39.14°, lon=154.91°, alt=800km
+2026-02-19 02:02:26.449 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-39.14°, lon=-25.09°, alt=800km
+2026-02-19 02:02:26.451 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-37.87°, lon=-129.19°, alt=550km
+2026-02-19 02:02:26.453 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-7.78°, lon=81.14°, alt=550km
+2026-02-19 02:02:26.456 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=7.78°, lon=-53.03°, alt=550km
+2026-02-19 02:02:26.458 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=7.78°, lon=-87.40°, alt=550km
+2026-02-19 02:02:26.460 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:26.463 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-48.53°, lon=-146.05°, alt=550km
+2026-02-19 02:02:26.467 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:26.469 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:26.471 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:26.473 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:26.476 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:26.478 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:26.480 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:26.482 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:26.484 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:26.484 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:34.896 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:34.983 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:34.988 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=37.50°, lon=108.62°, alt=550km
+2026-02-19 02:02:34.990 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-38.93°, lon=155.48°, alt=800km
+2026-02-19 02:02:34.992 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-38.93°, lon=-24.52°, alt=800km
+2026-02-19 02:02:34.998 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=8.24°, lon=16.04°, alt=550km
+2026-02-19 02:02:35.000 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=48.77°, lon=57.62°, alt=550km
+2026-02-19 02:02:35.002 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-37.50°, lon=-174.52°, alt=550km
+2026-02-19 02:02:35.004 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-8.24°, lon=-163.96°, alt=550km
+2026-02-19 02:02:35.006 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:35.009 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=48.77°, lon=-34.06°, alt=550km
+2026-02-19 02:02:35.012 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:35.014 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:35.016 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:35.018 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:35.020 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:35.022 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:35.025 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:35.035 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:35.036 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:35.037 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:36.494 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:36.570 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:36.576 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=37.43°, lon=97.25°, alt=550km
+2026-02-19 02:02:36.577 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-38.89°, lon=155.58°, alt=800km
+2026-02-19 02:02:36.580 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-38.89°, lon=-24.42°, alt=800km
+2026-02-19 02:02:36.582 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-37.43°, lon=-128.59°, alt=550km
+2026-02-19 02:02:36.584 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-8.32°, lon=81.51°, alt=550km
+2026-02-19 02:02:36.586 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=8.32°, lon=-52.65°, alt=550km
+2026-02-19 02:02:36.588 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=8.32°, lon=-87.03°, alt=550km
+2026-02-19 02:02:36.591 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:36.593 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-48.81°, lon=-145.16°, alt=550km
+2026-02-19 02:02:36.595 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:36.597 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:36.599 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:36.601 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:36.603 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:36.606 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:36.608 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:36.613 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:36.615 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:36.615 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:45.057 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:45.144 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:45.150 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=37.06°, lon=109.22°, alt=550km
+2026-02-19 02:02:45.152 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-38.67°, lon=156.15°, alt=800km
+2026-02-19 02:02:45.154 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-38.67°, lon=-23.85°, alt=800km
+2026-02-19 02:02:45.156 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=8.77°, lon=16.42°, alt=550km
+2026-02-19 02:02:45.158 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=49.04°, lon=58.52°, alt=550km
+2026-02-19 02:02:45.161 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-37.06°, lon=-173.91°, alt=550km
+2026-02-19 02:02:45.164 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-8.77°, lon=-163.58°, alt=550km
+2026-02-19 02:02:45.166 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:45.168 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=49.04°, lon=-33.15°, alt=550km
+2026-02-19 02:02:45.170 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:45.172 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:45.175 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:45.181 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:45.183 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:45.186 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:45.189 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:45.191 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:45.194 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:45.194 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:46.633 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:46.709 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:46.713 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=36.99°, lon=97.85°, alt=550km
+2026-02-19 02:02:46.714 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-38.63°, lon=156.25°, alt=800km
+2026-02-19 02:02:46.717 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-38.63°, lon=-23.75°, alt=800km
+2026-02-19 02:02:46.719 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-36.99°, lon=-127.99°, alt=550km
+2026-02-19 02:02:46.721 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-8.86°, lon=81.88°, alt=550km
+2026-02-19 02:02:46.723 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=8.86°, lon=-52.28°, alt=550km
+2026-02-19 02:02:46.725 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=8.86°, lon=-86.66°, alt=550km
+2026-02-19 02:02:46.730 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:46.732 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-49.08°, lon=-144.26°, alt=550km
+2026-02-19 02:02:46.734 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:46.736 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:46.739 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:46.742 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:46.746 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:46.748 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:46.750 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:46.752 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:46.755 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:46.755 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:55.223 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:55.307 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:55.312 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=36.61°, lon=109.81°, alt=550km
+2026-02-19 02:02:55.317 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-38.41°, lon=156.81°, alt=800km
+2026-02-19 02:02:55.319 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-38.41°, lon=-23.19°, alt=800km
+2026-02-19 02:02:55.321 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=9.31°, lon=16.79°, alt=550km
+2026-02-19 02:02:55.323 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=49.30°, lon=59.43°, alt=550km
+2026-02-19 02:02:55.325 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-36.61°, lon=-173.32°, alt=550km
+2026-02-19 02:02:55.327 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-9.31°, lon=-163.21°, alt=550km
+2026-02-19 02:02:55.329 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:55.332 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=49.30°, lon=-32.24°, alt=550km
+2026-02-19 02:02:55.334 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:55.336 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:55.339 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:55.341 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:55.343 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:55.406 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:55.407 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:55.410 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:55.412 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:55.412 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:02:56.777 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:02:56.867 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:02:56.871 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=36.54°, lon=98.44°, alt=550km
+2026-02-19 02:02:56.874 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-38.37°, lon=156.91°, alt=800km
+2026-02-19 02:02:56.876 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-38.37°, lon=-23.09°, alt=800km
+2026-02-19 02:02:56.878 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=-36.54°, lon=-127.39°, alt=550km
+2026-02-19 02:02:56.880 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=-9.39°, lon=82.26°, alt=550km
+2026-02-19 02:02:56.882 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=9.39°, lon=-51.90°, alt=550km
+2026-02-19 02:02:56.884 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=9.39°, lon=-86.28°, alt=550km
+2026-02-19 02:02:56.886 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:02:56.889 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=-49.34°, lon=-143.35°, alt=550km
+2026-02-19 02:02:56.891 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:02:56.893 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:02:56.895 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:02:56.898 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:02:56.900 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:02:56.905 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:02:56.908 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:02:56.911 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:02:56.913 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:02:56.913 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...
+2026-02-19 02:03:05.451 | INFO     | __main__:main:410 - 实例统计: Detect=2, Light=6, Ground=1
+2026-02-19 02:03:05.546 | DEBUG    | __main__:update_link_parameters:266 - 更新 node_0 的 27 条链路参数
+2026-02-19 02:03:05.551 | DEBUG    | __main__:main:432 - 位置更新: 2201d360 -> lat=36.16°, lon=110.40°, alt=550km
+2026-02-19 02:03:05.553 | DEBUG    | __main__:main:432 - 位置更新: 2c07104a -> lat=-38.14°, lon=157.47°, alt=800km
+2026-02-19 02:03:05.556 | DEBUG    | __main__:main:432 - 位置更新: 3814b30d -> lat=-38.14°, lon=-22.53°, alt=800km
+2026-02-19 02:03:05.558 | DEBUG    | __main__:main:432 - 位置更新: 47ee2c87 -> lat=9.85°, lon=17.17°, alt=550km
+2026-02-19 02:03:05.560 | DEBUG    | __main__:main:432 - 位置更新: 651b22a4 -> lat=49.56°, lon=60.36°, alt=550km
+2026-02-19 02:03:05.562 | DEBUG    | __main__:main:432 - 位置更新: 69bffd95 -> lat=-36.16°, lon=-172.73°, alt=550km
+2026-02-19 02:03:05.565 | DEBUG    | __main__:main:432 - 位置更新: b01e028c -> lat=-9.85°, lon=-162.83°, alt=550km
+2026-02-19 02:03:05.567 | DEBUG    | __main__:main:432 - 位置更新: c84161c2 -> lat=39.90°, lon=116.40°, alt=0km
+2026-02-19 02:03:05.570 | DEBUG    | __main__:main:432 - 位置更新: cee41025 -> lat=49.56°, lon=-31.31°, alt=550km
+2026-02-19 02:03:05.572 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 2201d360 -> Detect: 2c07104a
+2026-02-19 02:03:05.577 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 47ee2c87 -> Detect: 3814b30d
+2026-02-19 02:03:05.580 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 651b22a4 -> Detect: 3814b30d
+2026-02-19 02:03:05.582 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: 69bffd95 -> Detect: 2c07104a
+2026-02-19 02:03:05.585 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: b01e028c -> Detect: 2c07104a
+2026-02-19 02:03:05.587 | DEBUG    | __main__:update_agent_connections:329 - 更新配置: cee41025 -> Detect: 3814b30d
+2026-02-19 02:03:05.590 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 2c07104a, 管理 3 个Light Agent
+2026-02-19 02:03:05.592 | DEBUG    | __main__:update_agent_connections:350 - 更新配置: 3814b30d, 管理 3 个Light Agent
+2026-02-19 02:03:05.595 | DEBUG    | __main__:update_agent_connections:365 - 更新Ground配置: c84161c2, 连接 2 个Detect Agent
+2026-02-19 02:03:05.595 | DEBUG    | __main__:main:437 - 配置更新完成，等待10秒...

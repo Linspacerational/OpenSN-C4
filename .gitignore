@@ -11,6 +11,7 @@
 #[Runtime Temperary Files]
 **/tmp
 configuration
+TopoConfigurators/AgentNetwork/configurator.log
 
 #[Build Mid-Files]
 **/cmake-build-debug

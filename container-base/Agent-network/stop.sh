@@ -17,14 +17,16 @@ printf "\n"
 
 # 1. 停止 Agent Configurator
 printf "[1/4] 停止 Agent Configurator...\n"
-if [ -f "$CONFIGURATOR_PID" ]; then
-    PID=$(cat "$CONFIGURATOR_PID")
-    kill -9 "$PID" 2>/dev/null && printf "  - 已停止 Configurator (PID: %s)\n" "$PID" || printf "  - Configurator 未运行\n"
-    rm -f "$CONFIGURATOR_PID"
+# 先通过 pgrep 找实际 python 进程并杀掉
+PYTHON_PIDS=$(pgrep -f "python3 main.py" 2>/dev/null)
+if [ -n "$PYTHON_PIDS" ]; then
+    echo "$PYTHON_PIDS" | xargs kill -9 2>/dev/null
+    printf "  - 已停止 Configurator (PIDs: %s)\n" "$(echo $PYTHON_PIDS | tr '\n' ' ')"
 else
-    # 尝试通过进程名停止
-    pkill -9 -f "AgentNetwork/main.py" 2>/dev/null && printf "  - 已停止 Configurator\n" || printf "  - Configurator 未运行\n"
+    printf "  - Configurator 未运行\n"
 fi
+# 清理 PID 文件
+rm -f "$CONFIGURATOR_PID" 2>/dev/null
 
 # 2. 停止所有 Agent 相关容器
 printf "[2/4] 停止 Agent 容器...\n"

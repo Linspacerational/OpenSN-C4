@@ -122,16 +122,19 @@
         }
     ],
     "links": [
-        {"end1": "DETECT_A", "end2": "LIGHT_A1", "type": "intra-orbit"},
-        {"end1": "LIGHT_A1", "end2": "LIGHT_A2", "type": "intra-orbit"},
-        {"end1": "LIGHT_A2", "end2": "LIGHT_A3", "type": "intra-orbit"},
-        {"end1": "LIGHT_A3", "end2": "DETECT_A", "type": "intra-orbit"},
+        {"end_indexes": [0, 1], "type": "vlink"},
+        {"end_indexes": [1, 2], "type": "vlink"},
+        {"end_indexes": [2, 3], "type": "vlink"},
+        {"end_indexes": [3, 0], "type": "vlink"},
         
-        {"end1": "DETECT_B", "end2": "LIGHT_B1", "type": "intra-orbit"},
-        {"end1": "LIGHT_B1", "end2": "LIGHT_B2", "type": "intra-orbit"},
-        {"end1": "LIGHT_B2", "end2": "LIGHT_B3", "type": "intra-orbit"},
-        {"end1": "LIGHT_B3", "end2": "DETECT_B", "type": "intra-orbit"},
+        {"end_indexes": [4, 5], "type": "vlink"},
+        {"end_indexes": [5, 6], "type": "vlink"},
+        {"end_indexes": [6, 7], "type": "vlink"},
+        {"end_indexes": [7, 4], "type": "vlink"},
         
-        {"end1": "DETECT_A", "end2": "DETECT_B", "type": "inter-orbit"}
+        {"end_indexes": [0, 4], "type": "vlink"},
+        
+        {"end_indexes": [0, 8], "type": "vlink"},
+        {"end_indexes": [4, 8], "type": "vlink"}
     ]
 }

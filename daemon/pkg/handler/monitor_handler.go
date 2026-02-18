@@ -33,8 +33,9 @@ func GetNodeResourceDataHandler(ctx *gin.Context) {
 				Code:    -1,
 				Message: errMsg,
 			})
-			nodeIndexes = append(nodeIndexes, nodeIndex)
+			return
 		}
+		nodeIndexes = append(nodeIndexes, nodeIndex)
 	}
 	hostResources, err := synchronizer.GetLastNodeResourceDatas(nodeIndexes)
 	if err != nil {
